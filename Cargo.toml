@@ -20,13 +20,13 @@ crossterm = "0.29.0"
 dirs = "7.0.0"
 flate2 = "1.1.10"
 image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp", "gif", "tiff", "bmp"], optional = true }
-image_hasher = { version = "3.1.1", optional = true }
+image_hasher = { version = "4.0.0", optional = true }
 plist = "1.10.1"
 ratatui = "0.30.2"
 rayon = "1.12.0"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1.0.151"
-sysinfo = "0.39.6"
+sysinfo = "0.40.5"
 toml = { version = "1.1.6", default-features = false, features = ["parse", "std", "serde"] }
 trash = "5.2.9"
 xxhash-rust = { version = "0.8.19", features = ["xxh3"] }
